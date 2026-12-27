@@ -99,7 +99,20 @@ Suggestions for changes and extensions are more than welcome.
 
 # DIAGNOSTICS
 
-No special exceptions/diagnostics are used at this time.
+The fallback methods warn when called without any arguments after the
+invocant. Pass a date to `is_holiday` and a year to `holidays`. The
+methods leave the date format and validation to the subclass.
+
+- `is_holiday called without a date`
+
+    The method returns 0.
+
+- `holidays called without a year`
+
+    The method returns a new, empty hash reference.
+
+To suppress these warnings in a lexical scope after loading this module,
+use `no warnings 'Date::Holidays::Super';`.
 
 # CONFIGURATION AND ENVIRONMENT
 
