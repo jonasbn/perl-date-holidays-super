@@ -23,7 +23,7 @@ Date::Holidays::Super - a SUPER class for the Date::Holidays::\* modules
 
 # VERSION
 
-This POD described version 0.03 of Date::Holidays::Super
+This POD describes version 0.07 of Date::Holidays::Super
 
 # DESCRIPTION
 
