@@ -174,8 +174,9 @@ The method returns a new, empty hash reference.
 To suppress these warnings in a lexical scope after loading this module,
 use C<no warnings 'Date::Holidays::Super';>.
 
-The setting applies where the method is called, so it has no effect on
-calls made through a wrapper such as L<Date::Holidays>.
+The setting that counts is that of the code calling this class or a
+subclass of it. If another module makes the call for you, that module's
+setting applies, not yours.
 
 =head1 CONFIGURATION AND ENVIRONMENT
 
