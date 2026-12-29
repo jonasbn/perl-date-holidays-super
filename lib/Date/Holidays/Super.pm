@@ -39,7 +39,7 @@ __END__
 
 =begin stopwords
 
-jonasbn brømsø
+jonasbn brømsø invocant leslieeeth ACKNOWLEDGEMENTS
 
 =end stopwords
 
@@ -174,6 +174,9 @@ The method returns a new, empty hash reference.
 To suppress these warnings in a lexical scope after loading this module,
 use C<no warnings 'Date::Holidays::Super';>.
 
+The setting applies where the method is called, so it has no effect on
+calls made through a wrapper such as L<Date::Holidays>.
+
 =head1 CONFIGURATION AND ENVIRONMENT
 
 No special configuration and/or environment required
@@ -213,6 +216,15 @@ Please report issues via GitHub:
 =over
 
 =item * Jonas Brømsø, (jonasbn) - C<< <jonasbn@cpan.org> >>
+
+=back
+
+=head1 ACKNOWLEDGEMENTS
+
+=over
+
+=item * Leslie (L<leslieeeth|https://github.com/leslieeeth>), for the
+diagnostics and for fixing the shared hash in C<holidays>
 
 =back
 

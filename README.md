@@ -114,6 +114,9 @@ methods leave the date format and validation to the subclass.
 To suppress these warnings in a lexical scope after loading this module,
 use `no warnings 'Date::Holidays::Super';`.
 
+The setting applies where the method is called, so it has no effect on
+calls made through a wrapper such as [Date::Holidays](https://metacpan.org/pod/Date%3A%3AHolidays).
+
 # CONFIGURATION AND ENVIRONMENT
 
 No special configuration and/or environment required
@@ -141,6 +144,11 @@ Please report issues via GitHub:
 # AUTHOR
 
 - Jonas Brømsø, (jonasbn) - `<jonasbn@cpan.org>`
+
+# ACKNOWLEDGEMENTS
+
+- Leslie ([leslieeeth](https://github.com/leslieeeth)), for the
+diagnostics and for fixing the shared hash in `holidays`
 
 # LICENSE AND COPYRIGHT
 

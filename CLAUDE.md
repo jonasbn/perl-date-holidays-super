@@ -43,10 +43,6 @@ The base class has no constructor: subclasses supply their own `new`, as
 `t/TestModule.pm` does. The tests exercise the base class only through that
 subclass.
 
-`holidays` is written as `return \%;;`, which returns a reference to the global
-hash `%;` rather than a new hash. Every call returns the same reference, so
-anything a caller adds to it shows up in later calls.
-
 ## Build and release
 
 - `README.md` is generated from the POD in `Super.pm` by

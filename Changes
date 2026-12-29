@@ -1,5 +1,12 @@
 Changes file for Date-Holidays-Super
 
+0.07 Not Released feature release, update not required
+
+- is_holiday and holidays now warn when called without arguments, see
+  issue #4 via PR #50 from @leslieeeth
+
+- holidays now returns a new empty hash on each call instead of a shared one
+
 0.06 2021-05-16 maintenance release update not required
 
 - Changed bug reporting resource to GitHub from RT as per issue #6 via PR #7
